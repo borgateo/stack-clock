@@ -3,7 +3,7 @@
 A tiny macOS menu bar clock that stacks the hour above the minutes, so it takes about
 as much room as one icon.
 
-![StackClock in the menu bar, next to another icon](docs/preview.png)
+<img src="docs/preview.png" width="111" alt="StackClock in the menu bar showing 21 above 36">
 
 - **Narrow**: about 13 pt wide, handy on MacBooks where the notch eats the menu bar.
 - **Light on resources**: it wakes once a minute, on the minute. About 14 MB of memory
