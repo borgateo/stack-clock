@@ -8,7 +8,8 @@ as much room as one icon.
 - **Narrow**: about 13 pt wide, handy on MacBooks where the notch eats the menu bar.
 - **Light on resources**: it wakes once a minute, on the minute. About 14 MB of memory
   and 0% CPU in Activity Monitor.
-- **Follows the system**: 12- or 24-hour time, time zone, language, light and dark menu bar.
+- **Follows the system**: 12- or 24-hour time, time zone, date language, light and dark
+  menu bar. The menu is in English, or Italian if that's your system language.
 - **One file**: about 150 lines of Swift and AppKit, no dependencies, no Xcode project.
 
 Click it for the full date, a **Launch at Login** switch and **Quit**.
@@ -25,6 +26,8 @@ System Settings → Privacy & Security and click **Open Anyway**. Or, from Termi
 ```sh
 xattr -dr com.apple.quarantine /Applications/StackClock.app
 ```
+
+Then turn on **Launch at Login** from its menu if you want it to start by itself.
 
 If you'd rather not trust a downloaded binary, build it yourself as below.
 
@@ -51,12 +54,24 @@ macOS 11 Big Sur, and menu bar managers can't hide it either.
 
 What you can do is shrink it to a single small icon:
 
-1. Open **System Settings → Menu Bar → Clock Options**.
+1. Open **System Settings → Menu Bar → Clock Options** (on macOS 13–15:
+   **System Settings → Control Center → Clock Options**).
 2. Choose the **analog** style.
 3. Turn off showing the date and the day of the week.
 
 Then let StackClock show the time. If you'd like Apple to bring the option back, you can
 ask for it through [macOS Feedback](https://www.apple.com/feedback/macos.html).
+
+## Privacy
+
+StackClock doesn't connect to the internet, collect any data or ask for any permission.
+It only reads the system clock.
+
+## Uninstall
+
+1. Turn off **Launch at Login** from its menu.
+2. Choose **Quit**.
+3. Move `StackClock.app` to the Trash. It leaves no other files behind.
 
 ## Notes
 
