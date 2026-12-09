@@ -13,7 +13,22 @@ as much room as one icon.
 
 Click it for the full date, a **Launch at Login** switch and **Quit**.
 
-## Install
+## Download
+
+Get `StackClock-x.y.zip` from the [latest release](https://github.com/borgateo/stack-clock/releases/latest),
+unzip it and drag `StackClock.app` to your Applications folder. It runs on macOS 13 or
+later, on Apple silicon and Intel.
+
+The app isn't notarized by Apple, so the first launch is blocked. Open it once, then go to
+System Settings → Privacy & Security and click **Open Anyway**. Or, from Terminal:
+
+```sh
+xattr -dr com.apple.quarantine /Applications/StackClock.app
+```
+
+If you'd rather not trust a downloaded binary, build it yourself as below.
+
+## Build from source
 
 You need macOS 13 or later and the Xcode Command Line Tools (`xcode-select --install`).
 
