@@ -44,11 +44,22 @@ cd stack-clock
 
 Then turn on **Launch at Login** from its menu if you want it to start by itself.
 
+## What about the system clock?
+
+You can't remove it. macOS hasn't allowed turning off the built-in menu bar clock since
+macOS 11 Big Sur, and menu bar managers can't hide it either.
+
+What you can do is shrink it to a single small icon:
+
+1. Open **System Settings → Menu Bar → Clock Options**.
+2. Choose the **analog** style.
+3. Turn off showing the date and the day of the week.
+
+Then let StackClock show the time. If you'd like Apple to bring the option back, you can
+ask for it through [macOS Feedback](https://www.apple.com/feedback/macos.html).
+
 ## Notes
 
-- macOS doesn't let you remove the system clock. Set it to analog
-  (System Settings → Control Center → Clock Options) to keep it small, or hide it with
-  a menu bar manager.
 - The app is signed ad hoc on your machine. After a rebuild, toggle **Launch at Login**
   off and on again so macOS picks up the new build.
 - To change the size or weight of the digits, edit `render()` in `main.swift` and run
