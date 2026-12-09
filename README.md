@@ -71,7 +71,10 @@ It only reads the system clock.
 
 1. Turn off **Launch at Login** from its menu.
 2. Choose **Quit**.
-3. Move `StackClock.app` to the Trash. It leaves no other files behind.
+3. Move `StackClock.app` to the Trash.
+
+The only thing that may stay behind is a tiny preferences file that macOS writes if you
+moved the icon: `defaults delete com.borgateo.stackclock` removes it.
 
 ## Notes
 
